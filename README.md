@@ -68,27 +68,25 @@ unzip creditcardfraud.zip
    jupyter notebook credit_card_fraud_detection.ipynb
    ```
 
-## 4-Week Milestones
-
-### Week 1: EDA + Scaling + Imbalance Check
+### EDA + Scaling + Imbalance Check
 - Exploratory Data Analysis
 - Class imbalance identification (99.83% legitimate, 0.17% fraudulent)
 - Feature scaling using RobustScaler
 - Data preparation for modeling
 
-### Week 2: LOF Baseline Implementation
+### LOF Baseline Implementation
 - Local Outlier Factor model implementation
 - Contamination parameter tuning
 - Evaluation using PR-AUC, ROC-AUC, and Precision@K
 - Visualization of results
 
-### Week 3: IsolationForest Comparison + Tuning
+### IsolationForest Comparison + Tuning
 - IsolationForest model implementation
 - Hyperparameter tuning (n_estimators, max_samples, contamination)
 - Model comparison (LOF vs IsolationForest)
 - Performance analysis and trade-offs
 
-### Week 4: Alert Policy Memo
+### Alert Policy Memo
 - Threshold analysis for different alert volumes
 - Precision/recall trade-off analysis
 - Alert policy memo with production recommendations
